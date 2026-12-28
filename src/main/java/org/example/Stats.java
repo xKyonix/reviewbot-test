@@ -28,6 +28,6 @@ public final class Stats {
         for (var value : values) {
             sum += value;
         }
-        return sum / values.length;
+        return (double) sum / values.length;
     }
 }

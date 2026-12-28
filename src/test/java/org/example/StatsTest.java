@@ -10,4 +10,9 @@ final class StatsTest {
     void maxOfSeveralValues() {
         assertEquals(7, Stats.max(new int[] { 3, 7, 5 }));
     }
+
+    @Test
+    void averageIsNotRounded() {
+        assertEquals(1.5, Stats.average(new int[] { 1, 2 }));
+    }
 }
