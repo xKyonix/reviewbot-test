@@ -13,7 +13,7 @@ public final class Stats {
     /// @return la plus grande
     public static int max(int[] values) {
         var max = values[0];
-        for (var i = 1; i <= values.length; i++) {
+        for (var i = 1; i < values.length; i++) {
             max = Math.max(max, values[i]);
         }
         return max;
